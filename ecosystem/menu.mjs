@@ -206,6 +206,12 @@ export const items = [
               icon: icon('f5xc:doc'),
             },
             {
+              label: 'Ansible',
+              description: 'Generate and run Ansible playbooks for F5 Distributed Cloud.',
+              href: 'https://f5-sales-demo.github.io/ansible/en/quickstart/',
+              icon: icon('carbon:terminal'),
+            },
+            {
               label: 'xcsh GitHub Action',
               description: 'Run pinned xcsh manifest operations in GitHub Actions.',
               href: 'https://f5-sales-demo.github.io/xcsh-action/en/',
