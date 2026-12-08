@@ -22,6 +22,12 @@ export const items = [
               icon: icon('f5xc:application-traffic-insight'),
             },
             {
+              label: 'Order of Operations',
+              description: 'Verify an F5 Distributed Cloud HTTP baseline and test processing order.',
+              href: 'https://f5-sales-demo.github.io/order-of-operations/en/',
+              icon: icon('f5xc:application-traffic-insight'),
+            },
+            {
               label: 'Bot Defense Advanced',
               description: 'Review behavioral bot detection and mitigation scenarios.',
               href: 'https://f5-sales-demo.github.io/bot-advanced/en/',

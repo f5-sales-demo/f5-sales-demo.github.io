@@ -17,6 +17,7 @@ export const searchSources = [
   { repo: 'bot-advanced', label: 'Bot Defense Advanced' },
   { repo: 'ddos', label: 'DDoS Mitigation' },
   { repo: 'webapp-api-protection', label: 'Web App & API Protection' },
+  { repo: 'order-of-operations', label: 'Order of Operations' },
   { repo: 'api-protection', label: 'API Protection' },
   { repo: 'xcsh', label: 'xcsh' },
   { repo: 'xcsh-action', label: 'xcsh GitHub Action' },
