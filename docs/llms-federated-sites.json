@@ -126,24 +126,6 @@
     "category": "product-features"
   },
   {
-    "label": "API Protection",
-    "url": "https://f5-sales-demo.github.io/api-protection/llms.txt",
-    "description": "Find guides to API discovery, schema validation, and request controls.",
-    "category": "product-features"
-  },
-  {
-    "label": "Bot Defense Standard",
-    "url": "https://f5-sales-demo.github.io/bot-standard/llms.txt",
-    "description": "Review bot classification, verified crawlers, and blocking policies.",
-    "category": "product-features"
-  },
-  {
-    "label": "Bot Defense Advanced",
-    "url": "https://f5-sales-demo.github.io/bot-advanced/llms.txt",
-    "description": "Review behavioral bot detection and mitigation scenarios.",
-    "category": "product-features"
-  },
-  {
     "label": "Client-Side Defense",
     "url": "https://f5-sales-demo.github.io/client-side-defense/llms.txt",
     "description": "Deploy browser script monitoring with an API or Terraform workflow.",
@@ -156,33 +138,15 @@
     "category": "product-features"
   },
   {
-    "label": "Web App Scanning",
-    "url": "https://f5-sales-demo.github.io/was/llms.txt",
-    "description": "Find web application vulnerability scanning guides.",
-    "category": "product-features"
-  },
-  {
     "label": "Multi-Cloud Networking",
     "url": "https://f5-sales-demo.github.io/multi-cloud-networking/llms.txt",
     "description": "Find site deployment and cross-cloud connectivity guides.",
     "category": "product-features"
   },
   {
-    "label": "Content Delivery Network",
-    "url": "https://f5-sales-demo.github.io/cdn/llms.txt",
-    "description": "Review content delivery network (CDN) caching and origin configuration.",
-    "category": "product-features"
-  },
-  {
     "label": "DNS Management",
     "url": "https://f5-sales-demo.github.io/dns/llms.txt",
     "description": "Find Domain Name System (DNS) zone and load balancing guides.",
-    "category": "product-features"
-  },
-  {
-    "label": "NGINX One",
-    "url": "https://f5-sales-demo.github.io/nginx/llms.txt",
-    "description": "Review NGINX instance visibility and configuration management.",
     "category": "product-features"
   },
   {
@@ -219,12 +183,6 @@
     "label": "Demo resource catalog",
     "url": "https://f5-sales-demo.github.io/demo-resources/llms.txt",
     "description": "Choose origin, traffic, and CDN simulation resources for a demo environment.",
-    "category": "lab-infrastructure"
-  },
-  {
-    "label": "Demo resource template",
-    "url": "https://f5-sales-demo.github.io/demo-resource-template/llms.txt",
-    "description": "Source template for new demo components; replace placeholders before publication.",
     "category": "lab-infrastructure"
   },
   {

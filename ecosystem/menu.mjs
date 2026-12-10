@@ -16,28 +16,10 @@ export const items = [
               icon: icon('f5xc:web-app-and-api-protection'),
             },
             {
-              label: 'API Protection',
-              description: 'Find guides to API discovery, schema validation, and request controls.',
-              href: 'https://f5-sales-demo.github.io/api-protection/en/',
-              icon: icon('f5xc:application-traffic-insight'),
-            },
-            {
               label: 'Order of Operations',
               description: 'Verify an F5 Distributed Cloud HTTP baseline and test processing order.',
               href: 'https://f5-sales-demo.github.io/order-of-operations/en/',
               icon: icon('f5xc:application-traffic-insight'),
-            },
-            {
-              label: 'Bot Defense Advanced',
-              description: 'Review behavioral bot detection and mitigation scenarios.',
-              href: 'https://f5-sales-demo.github.io/bot-advanced/en/',
-              icon: icon('f5xc:bot-defense'),
-            },
-            {
-              label: 'Bot Defense Standard',
-              description: 'Review bot classification, verified crawlers, and blocking policies.',
-              href: 'https://f5-sales-demo.github.io/bot-standard/en/',
-              icon: icon('f5xc:bot-defense'),
             },
             {
               label: 'Client-Side Defense',
@@ -50,12 +32,6 @@ export const items = [
               description: 'Review distributed denial-of-service defenses and demo scenarios.',
               href: 'https://f5-sales-demo.github.io/ddos/en/',
               icon: icon('f5xc:ddos-and-transit-services'),
-            },
-            {
-              label: 'Web App Scanning',
-              description: 'Find web application vulnerability scanning guides.',
-              href: 'https://f5-sales-demo.github.io/was/en/',
-              icon: icon('f5xc:web-app-scanning'),
             },
             {
               label: 'Custom responses',
@@ -81,22 +57,10 @@ export const items = [
               icon: { asset: 'canada-flag.svg', width: 640, height: 480 },
             },
             {
-              label: 'Content Delivery Network',
-              description: 'Review content delivery network (CDN) caching and origin configuration.',
-              href: 'https://f5-sales-demo.github.io/cdn/en/',
-              icon: icon('f5xc:content-delivery-network'),
-            },
-            {
               label: 'DNS Management',
               description: 'Find Domain Name System (DNS) zone and load balancing guides.',
               href: 'https://f5-sales-demo.github.io/dns/en/',
               icon: icon('f5xc:dns-management'),
-            },
-            {
-              label: 'NGINX One',
-              description: 'Review NGINX instance visibility and configuration management.',
-              href: 'https://f5-sales-demo.github.io/nginx/en/',
-              icon: icon('f5xc:nginx-one'),
             },
           ],
         },
