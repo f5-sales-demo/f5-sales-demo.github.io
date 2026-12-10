@@ -208,14 +208,6 @@
     "url": "https://f5-sales-demo.github.io/apt-repo/en/"
   },
   {
-    "repo": "claude-code-proxy",
-    "label": "Claude Code proxy",
-    "description": "Find documentation for adapting Claude Code requests to other model providers.",
-    "group": "Developer tools",
-    "kind": "Documentation",
-    "url": "https://f5-sales-demo.github.io/claude-code-proxy/"
-  },
-  {
     "repo": "html-to-markdown",
     "label": "F5 documentation corpus",
     "description": "Browse curated F5 documentation and its Markdown sources.",

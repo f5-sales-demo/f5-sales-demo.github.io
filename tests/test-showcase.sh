@@ -9,7 +9,7 @@ import re
 from urllib.parse import urlsplit
 
 overview_only = {'api-protection', 'bot-advanced', 'bot-standard', 'cdn', 'nginx', 'was'}
-placeholder_docs = overview_only | {'demo-resource-template'}
+excluded_docs = overview_only | {'claude-code-proxy', 'demo-resource-template'}
 
 
 def documentation_slugs(urls):
@@ -38,7 +38,7 @@ for p in projects:
         assert p['url'] in catalog, f"demo catalog missing {p['repo']}"
 for name, page in [('demo catalog', catalog), ('ecosystem directory', ecosystem)]:
     slugs = linked_docs(page)
-    assert not placeholder_docs & slugs, f'{name} links to {placeholder_docs & slugs}'
+    assert not excluded_docs & slugs, f'{name} links to {excluded_docs & slugs}'
     assert 'webapp-api-protection' in slugs, f'{name} lost Web App & API Protection'
 assert 'observability' in linked_docs(ecosystem)
 assert 'https://github.com/f5-sales-demo/demo-resource-template)' in ecosystem
@@ -48,12 +48,12 @@ assert {p.parent.name for p in Path('docs').glob('*/index.mdx')} == set(locales)
 for locale in locales:
     homepage = Path(f'docs/{locale}/index.mdx').read_text()
     slugs = linked_docs(homepage)
-    assert not placeholder_docs & slugs, f'{locale} homepage links to {placeholder_docs & slugs}'
+    assert not excluded_docs & slugs, f'{locale} homepage links to {excluded_docs & slugs}'
     assert 'webapp-api-protection' in slugs, f'{locale} homepage lost Web App & API Protection'
 
 feed = json.loads(Path('docs/llms-federated-sites.json').read_text())
 feed_slugs = documentation_slugs(site['url'] for site in feed)
-assert not placeholder_docs & feed_slugs, f'federated LLM feed lists {placeholder_docs & feed_slugs}'
+assert not excluded_docs & feed_slugs, f'federated LLM feed lists {excluded_docs & feed_slugs}'
 assert {'webapp-api-protection', 'observability', 'cdn-simulator'} <= feed_slugs
 assert 'https://f5-sales-demo.github.io/canada/en/' in catalog
 assert 'https://f5-sales-demo.github.io/docs-builder/' not in root, 'platform internals belong in directory'

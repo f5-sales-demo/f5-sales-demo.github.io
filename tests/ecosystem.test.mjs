@@ -5,13 +5,14 @@ import { items as defaultMegaMenuItems } from '../ecosystem/menu.mjs';
 import { searchSources as federatedSearchSites } from '../ecosystem/search.mjs';
 
 const links = defaultMegaMenuItems.flatMap((item) => item.content?.categories?.flatMap((c) => c.items) || []);
-const placeholderDocs = [
+const excludedDocs = [
   'api-protection',
   'bot-advanced',
   'bot-standard',
   'cdn',
   'nginx',
   'was',
+  'claude-code-proxy',
   'demo-resource-template',
 ];
 
@@ -29,7 +30,7 @@ function assertDiscovery(items, sources) {
     }
   }
   const searchRepos = new Set(sources.map((source) => source.repo));
-  for (const repo of placeholderDocs) {
+  for (const repo of excludedDocs) {
     assert.ok(!menuRepos.has(repo), `shared menu contains ${repo}`);
     assert.ok(!searchRepos.has(repo), `federated search contains ${repo}`);
   }
@@ -39,7 +40,7 @@ function assertDiscovery(items, sources) {
   }
 }
 
-it('excludes placeholder documentation from the shared menu and search sources', () => {
+it('excludes unlisted documentation from the shared menu and search sources', () => {
   assertDiscovery(defaultMegaMenuItems, federatedSearchSites);
 });
 
