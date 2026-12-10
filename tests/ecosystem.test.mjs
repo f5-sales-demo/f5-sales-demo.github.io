@@ -5,7 +5,15 @@ import { items as defaultMegaMenuItems } from '../ecosystem/menu.mjs';
 import { searchSources as federatedSearchSites } from '../ecosystem/search.mjs';
 
 const links = defaultMegaMenuItems.flatMap((item) => item.content?.categories?.flatMap((c) => c.items) || []);
-const placeholderDocs = ['api-protection', 'bot-advanced', 'bot-standard', 'cdn', 'nginx', 'was', 'demo-resource-template'];
+const placeholderDocs = [
+  'api-protection',
+  'bot-advanced',
+  'bot-standard',
+  'cdn',
+  'nginx',
+  'was',
+  'demo-resource-template',
+];
 
 function assertDiscovery(items, sources) {
   const menuRepos = new Set();
