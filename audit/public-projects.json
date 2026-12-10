@@ -8,30 +8,6 @@
     "url": "https://f5-sales-demo.github.io/webapp-api-protection/en/"
   },
   {
-    "repo": "api-protection",
-    "label": "API Protection",
-    "description": "Find guides to API discovery, schema validation, and request controls.",
-    "group": "Security",
-    "kind": "Capability guide",
-    "url": "https://f5-sales-demo.github.io/api-protection/en/"
-  },
-  {
-    "repo": "bot-advanced",
-    "label": "Bot Defense Advanced",
-    "description": "Review behavioral bot detection and mitigation scenarios.",
-    "group": "Security",
-    "kind": "Capability guide",
-    "url": "https://f5-sales-demo.github.io/bot-advanced/en/"
-  },
-  {
-    "repo": "bot-standard",
-    "label": "Bot Defense Standard",
-    "description": "Review bot classification, verified crawlers, and blocking policies.",
-    "group": "Security",
-    "kind": "Capability guide",
-    "url": "https://f5-sales-demo.github.io/bot-standard/en/"
-  },
-  {
     "repo": "client-side-defense",
     "label": "Client-Side Defense",
     "description": "Deploy browser script monitoring with an API or Terraform workflow.",
@@ -46,14 +22,6 @@
     "group": "Security",
     "kind": "Capability guide",
     "url": "https://f5-sales-demo.github.io/ddos/en/"
-  },
-  {
-    "repo": "was",
-    "label": "Web App Scanning",
-    "description": "Find web application vulnerability scanning guides.",
-    "group": "Security",
-    "kind": "Capability guide",
-    "url": "https://f5-sales-demo.github.io/was/en/"
   },
   {
     "repo": "custom-responses",
@@ -72,28 +40,12 @@
     "url": "https://f5-sales-demo.github.io/multi-cloud-networking/en/"
   },
   {
-    "repo": "cdn",
-    "label": "Content Delivery Network",
-    "description": "Review content delivery network (CDN) caching and origin configuration.",
-    "group": "Networking and performance",
-    "kind": "Capability guide",
-    "url": "https://f5-sales-demo.github.io/cdn/en/"
-  },
-  {
     "repo": "dns",
     "label": "DNS Management",
     "description": "Find Domain Name System (DNS) zone and load balancing guides.",
     "group": "Networking and performance",
     "kind": "Capability guide",
     "url": "https://f5-sales-demo.github.io/dns/en/"
-  },
-  {
-    "repo": "nginx",
-    "label": "NGINX One",
-    "description": "Review NGINX instance visibility and configuration management.",
-    "group": "Networking and performance",
-    "kind": "Capability guide",
-    "url": "https://f5-sales-demo.github.io/nginx/en/"
   },
   {
     "repo": "canada",
